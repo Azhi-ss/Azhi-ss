@@ -2,7 +2,6 @@
   
   <g transform="translate(0, 0)">
     <rect x="0.5" y="0.5" width="203" height="161" fill="#12161F" stroke="#283142" stroke-width="1"/>
-    <rect x="0.5" y="0.5" width="2.5" height="161" fill="#DAB289"/>
     <path d="M6 11V6H11 M193 6H198V11 M6 151V156H11 M193 156H198V151" fill="none" stroke="#3B465C" stroke-width="1"/>
     <text x="15" y="21" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.0" fill="#8B96AA">01 // AGENT SYSTEMS</text>
     <rect x="15" y="32" width="42" height="42" fill="#161C27" stroke="#283142" stroke-width="1"/>
@@ -23,7 +22,6 @@
   </g>
   <g transform="translate(216, 0)">
     <rect x="0.5" y="0.5" width="203" height="161" fill="#12161F" stroke="#283142" stroke-width="1"/>
-    <rect x="0.5" y="0.5" width="2.5" height="161" fill="#A3B3CA"/>
     <path d="M6 11V6H11 M193 6H198V11 M6 151V156H11 M193 156H198V151" fill="none" stroke="#3B465C" stroke-width="1"/>
     <text x="15" y="21" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.0" fill="#8B96AA">02 // SKILL PACKS</text>
     <rect x="15" y="32" width="42" height="42" fill="#161C27" stroke="#283142" stroke-width="1"/>
@@ -37,11 +35,10 @@
     <text x="15" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#B2BCCB">Reusable skills for Claude,</text>
     <text x="15" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#B2BCCB">Codex, Cursor &amp; Pi runtimes.</text>
     <line x1="15" y1="149" x2="189" y2="149" stroke="#283142" stroke-width="1"/>
-    <line x1="15" y1="149" x2="53" y2="149" stroke="#A3B3CA" stroke-width="1.8"/>
+    <line x1="15" y1="149" x2="53" y2="149" stroke="#DAB289" stroke-width="1.8"/>
   </g>
   <g transform="translate(0, 174)">
     <rect x="0.5" y="0.5" width="203" height="161" fill="#12161F" stroke="#283142" stroke-width="1"/>
-    <rect x="0.5" y="0.5" width="2.5" height="161" fill="#DAB289"/>
     <path d="M6 11V6H11 M193 6H198V11 M6 151V156H11 M193 156H198V151" fill="none" stroke="#3B465C" stroke-width="1"/>
     <text x="15" y="21" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.0" fill="#8B96AA">03 // FIELD DELIVERY</text>
     <rect x="15" y="32" width="42" height="42" fill="#161C27" stroke="#283142" stroke-width="1"/>
@@ -60,7 +57,6 @@
   </g>
   <g transform="translate(216, 174)">
     <rect x="0.5" y="0.5" width="203" height="161" fill="#12161F" stroke="#283142" stroke-width="1"/>
-    <rect x="0.5" y="0.5" width="2.5" height="161" fill="#A3B3CA"/>
     <path d="M6 11V6H11 M193 6H198V11 M6 151V156H11 M193 156H198V151" fill="none" stroke="#3B465C" stroke-width="1"/>
     <text x="15" y="21" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.0" fill="#8B96AA">04 // DOMAIN CONTEXT</text>
     <rect x="15" y="32" width="42" height="42" fill="#161C27" stroke="#283142" stroke-width="1"/>
@@ -73,6 +69,6 @@
     <text x="15" y="117" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#B2BCCB">Scientific tooling, figure</text>
     <text x="15" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#B2BCCB">pipelines &amp; research evals.</text>
     <line x1="15" y1="149" x2="189" y2="149" stroke="#283142" stroke-width="1"/>
-    <line x1="15" y1="149" x2="53" y2="149" stroke="#A3B3CA" stroke-width="1.8"/>
+    <line x1="15" y1="149" x2="53" y2="149" stroke="#DAB289" stroke-width="1.8"/>
   </g>
 </svg>

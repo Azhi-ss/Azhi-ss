@@ -2,7 +2,6 @@
   
   <g transform="translate(0, 0)">
     <rect x="0.5" y="0.5" width="210" height="159" fill="#12161F" stroke="#283142" stroke-width="1"/>
-    <rect x="0.5" y="0.5" width="2.5" height="159" fill="#DAB289"/>
     <path d="M6 11V6H11 M200 6H205V11 M6 149V154H11 M200 154H205V149" fill="none" stroke="#3B465C" stroke-width="1"/>
 
     <!-- Top index & micro tag -->
@@ -31,7 +30,6 @@
   </g>
   <g transform="translate(223, 0)">
     <rect x="0.5" y="0.5" width="210" height="159" fill="#12161F" stroke="#283142" stroke-width="1"/>
-    <rect x="0.5" y="0.5" width="2.5" height="159" fill="#A3B3CA"/>
     <path d="M6 11V6H11 M200 6H205V11 M6 149V154H11 M200 154H205V149" fill="none" stroke="#3B465C" stroke-width="1"/>
 
     <!-- Top index & micro tag -->
@@ -53,11 +51,10 @@
 
     <!-- Subtle Bottom Calibration Tick -->
     <line x1="16" y1="147" x2="195" y2="147" stroke="#283142" stroke-width="1"/>
-    <line x1="16" y1="147" x2="54" y2="147" stroke="#A3B3CA" stroke-width="1.8"/>
+    <line x1="16" y1="147" x2="54" y2="147" stroke="#DAB289" stroke-width="1.8"/>
   </g>
   <g transform="translate(446, 0)">
     <rect x="0.5" y="0.5" width="210" height="159" fill="#12161F" stroke="#283142" stroke-width="1"/>
-    <rect x="0.5" y="0.5" width="2.5" height="159" fill="#DAB289"/>
     <path d="M6 11V6H11 M200 6H205V11 M6 149V154H11 M200 154H205V149" fill="none" stroke="#3B465C" stroke-width="1"/>
 
     <!-- Top index & micro tag -->
@@ -84,7 +81,6 @@
   </g>
   <g transform="translate(669, 0)">
     <rect x="0.5" y="0.5" width="210" height="159" fill="#12161F" stroke="#283142" stroke-width="1"/>
-    <rect x="0.5" y="0.5" width="2.5" height="159" fill="#A3B3CA"/>
     <path d="M6 11V6H11 M200 6H205V11 M6 149V154H11 M200 154H205V149" fill="none" stroke="#3B465C" stroke-width="1"/>
 
     <!-- Top index & micro tag -->
@@ -105,6 +101,6 @@
 
     <!-- Subtle Bottom Calibration Tick -->
     <line x1="16" y1="147" x2="195" y2="147" stroke="#283142" stroke-width="1"/>
-    <line x1="16" y1="147" x2="54" y2="147" stroke="#A3B3CA" stroke-width="1.8"/>
+    <line x1="16" y1="147" x2="54" y2="147" stroke="#DAB289" stroke-width="1.8"/>
   </g>
 </svg>
