@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 168" width="432" height="168" role="img" aria-label="cursorcli2api — HTTP API gateway in front of Cursor Agent CLI with Codex, Claude Code &amp; Gemini providers, SSE streaming &amp; auth.">
+  <!-- Solid Anti-Overlap Vitrine Slab (Uniform 1px Hairline Border) -->
+  <rect x="0.5" y="0.5" width="431" height="167" fill="#FFFFFF" stroke="#E1E5EE" stroke-width="1"/>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="1" y="1" width="430" height="31" fill="#F6F8FC"/>
+  <line x1="1" y1="32" x2="431" y2="32" stroke="#E1E5EE" stroke-width="1"/>
+  <text x="16" y="20" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#5C6474">02 // AGENT INFRA · GATEWAY</text>
+
+  <!-- Right Metric / Spec Badge -->
+  <rect x="294" y="7.5" width="124" height="17" fill="#FAF5EF" stroke="#E5D5C3" stroke-width="1"/>
+  <text x="356.0" y="19" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="0.6" fill="#7A583B">★ 89  ·  17 FORKS</text>
+
+  <!-- Icon Specimen Well -->
+  <rect x="16" y="44" width="38" height="38" fill="#F8FAFD" stroke="#E1E5EE" stroke-width="1"/>
+  
+    <rect x="22" y="58" width="10" height="10" fill="none" stroke="#111318" stroke-width="1.35"/>
+    <line x1="32" y1="63" x2="38" y2="63" stroke="#7A583B" stroke-width="1.5"/>
+    <path d="M38 54V72 M38 54H44 M38 63H44 M38 72H44" fill="none" stroke="#111318" stroke-width="1.3"/>
+    <polygon points="46,51.5 48.5,54 46,56.5 43.5,54" fill="#7A583B" stroke="none" stroke-width="1.2"/>
+    <polygon points="46,60.5 48.5,63 46,65.5 43.5,63" fill="#FFFFFF" stroke="#111318" stroke-width="1.2"/>
+    <polygon points="46,69.5 48.5,72 46,74.5 43.5,72" fill="#FFFFFF" stroke="#111318" stroke-width="1.2"/>
+    <polygon points="27,60.8 29.2,63 27,65.2 24.8,63" fill="#7A583B" stroke="none" stroke-width="1.2"/>
+
+  <!-- Repo Title + Arrow + Subtitle -->
+  <text x="66" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#111318">cursorcli2api</text>
+  <text x="416" y="60" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5C6474">↗</text>
+  <text x="66" y="77" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.9" fill="#7A583B">OPENAI &amp; ANTHROPIC-COMPATIBLE HTTP PROXY</text>
+
+  <!-- Two-Line Description (Generous Margins) -->
+  <text x="16" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4E5462">HTTP API gateway in front of Cursor Agent CLI with Codex,</text>
+  <text x="16" y="121" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#4E5462">Claude Code &amp; Gemini providers, SSE streaming &amp; auth.</text>
+
+  <!-- Bottom Calibration Footer -->
+  <line x1="16" y1="136" x2="416" y2="136" stroke="#E1E5EE" stroke-width="1"/>
+  <polygon points="21,148.7 24.3,152 21,155.3 17.7,152" fill="#7A583B" stroke="none" stroke-width="1.2"/>
+  <text x="31" y="155.5" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#111318">TypeScript</text>
+  <line x1="104" y1="146" x2="104" y2="158" stroke="#C8D0DF" stroke-width="1"/>
+  <text x="114" y="155.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#5C6474">Hono · SSE · Multi-CLI</text>
+  <text x="416" y="155.5" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#7A583B">FLAGSHIP</text>
+</svg>

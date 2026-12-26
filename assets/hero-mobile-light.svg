@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 428" width="420" height="428" role="img" aria-label="Zorya — Forward Deployed Engineer at DP Technology building AI4S Agents">
+  <defs>
+    <linearGradient id="hero-m-sky-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EAEFF7"/>
+      <stop offset="55%" stop-color="#FCFDFF"/>
+      <stop offset="100%" stop-color="#F7F4EE"/>
+    </linearGradient>
+    <radialGradient id="gyro-m-glow-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7A583B" stop-opacity="0.14"/>
+      <stop offset="70%" stop-color="#7A583B" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#7A583B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="420" height="428" fill="url(#hero-m-sky-light)"/>
+  <g opacity="0.55">
+    <line x1="35" y1="0" x2="35" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="70" y1="0" x2="70" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="105" y1="0" x2="105" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="140" y1="0" x2="140" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="175" y1="0" x2="175" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="210" y1="0" x2="210" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="245" y1="0" x2="245" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="280" y1="0" x2="280" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="315" y1="0" x2="315" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="350" y1="0" x2="350" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="385" y1="0" x2="385" y2="428" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="35" x2="420" y2="35" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="70" x2="420" y2="70" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="105" x2="420" y2="105" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="140" x2="420" y2="140" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="175" x2="420" y2="175" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="210" x2="420" y2="210" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="245" x2="420" y2="245" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="280" x2="420" y2="280" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="315" x2="420" y2="315" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="350" x2="420" y2="350" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="385" x2="420" y2="385" stroke="#E9EDF5" stroke-width="0.75"/>
+    <line x1="0" y1="420" x2="420" y2="420" stroke="#E9EDF5" stroke-width="0.75"/>
+  </g>
+  <rect x="0.5" y="0.5" width="419" height="427" fill="none" stroke="#E1E5EE" stroke-width="1"/>
+  <path d="M10 20V10H20 M400 10H410V20 M10 408V418H20 M400 418H410V408" fill="none" stroke="#111318" stroke-width="1.3"/>
+
+  <!-- Top Telemetry Coordinate Strip -->
+  <g>
+    <polygon points="26,24.4 29.6,28 26,31.6 22.4,28" fill="#7A583B" stroke="none" stroke-width="1.2"/>
+    <polygon points="26,24.4 29.6,28 26,31.6 22.4,28" fill="#7A583B">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="4.2s" repeatCount="indefinite"/>
+    </polygon>
+    <text x="38" y="31.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="1.4" fill="#5C6474">AZHI-SS // PROFILE.01</text>
+
+    <rect x="234" y="18" width="164" height="20" fill="#FFFFFF" stroke="#C8D0DF" stroke-width="1"/>
+    <text x="316" y="31" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="500" letter-spacing="1.1" fill="#111318">FDE · AI4S · AGENTS</text>
+  </g>
+
+  <line x1="22" y1="46" x2="398" y2="46" stroke="#E1E5EE" stroke-width="1"/>
+
+  <!-- Editorial Lockup -->
+  <text x="24" y="98" font-family="'Didot', 'Bodoni 72', 'Playfair Display', Georgia, 'Times New Roman', serif" font-size="48" font-weight="400" letter-spacing="-0.5" fill="#111318">Zorya</text>
+
+  <rect x="24" y="112" width="2.5" height="34" fill="#7A583B"/>
+  <text x="35" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#111318">Forward Deployed Engineer</text>
+  <text x="35" y="144" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#7A583B">@ DP Technology</text>
+
+  <text x="24" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4E5462">Building production agents, reusable skills,</text>
+  <text x="24" y="191" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#4E5462">and verifier-gated workflows for AI for Science.</text>
+
+  <!-- Optical Vernier Caliper -->
+  <g>
+    <line x1="24" y1="213" x2="396" y2="213" stroke="#111318" stroke-opacity="0.22" stroke-width="1"/>
+    <line x1="24" y1="208" x2="24" y2="218" stroke="#111318" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="140" y1="208" x2="140" y2="218" stroke="#7A583B" stroke-width="1.5"/>
+    <line x1="396" y1="208" x2="396" y2="218" stroke="#111318" stroke-opacity="0.45" stroke-width="1"/>
+    <line x1="140" y1="213" x2="278" y2="213" stroke="#111318" stroke-width="2.4"/>
+    <polygon points="278,208.5 282.5,213 278,217.5 273.5,213" fill="#111318" stroke="none" stroke-width="1.2"/>
+
+    <polygon points="28,231 31,234 28,237 25,234" fill="#7A583B" stroke="none" stroke-width="1.2"/>
+    <text x="38" y="237.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#5C6474">DP TECHNOLOGY</text>
+
+    <polygon points="166,231 169,234 166,237 163,234" fill="#111318" stroke="none" stroke-width="1.2"/>
+    <text x="176" y="237.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#5C6474">AI4S × AGENTS</text>
+
+    <polygon points="316,231 319,234 316,237 313,234" fill="#465062" stroke="none" stroke-width="1.2"/>
+    <text x="326" y="237.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#5C6474">BEIJING</text>
+  </g>
+
+  <line x1="22" y1="252" x2="398" y2="252" stroke="#E1E5EE" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <!-- Pure-Geometry Agent Verification Gyroscope -->
+  <g>
+    <circle cx="210" cy="326" r="62" fill="url(#gyro-m-glow-light)"/>
+    <ellipse cx="210" cy="388" rx="64" ry="6" fill="#DFE6F2" fill-opacity="0.55"/>
+
+    <circle cx="210" cy="326" r="58" fill="none" stroke="#C8D0DF" stroke-width="1"/>
+    <line x1="138" y1="326" x2="149" y2="326" stroke="#111318" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="271" y1="326" x2="282" y2="326" stroke="#111318" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="210" y1="260" x2="210" y2="266" stroke="#111318" stroke-opacity="0.4" stroke-width="1"/>
+    <line x1="210" y1="386" x2="210" y2="392" stroke="#111318" stroke-opacity="0.4" stroke-width="1"/>
+
+    <g>
+      <circle cx="210" cy="326" r="49" fill="none" stroke="#7A583B" stroke-opacity="0.72" stroke-width="1.3" stroke-dasharray="18 8 4 8"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 210 326" to="360 210 326" dur="54s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+      <line x1="246.0" y1="326.0" x2="253.0" y2="326.0" stroke="#111318" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="247.7" y1="336.1" x2="251.5" y2="337.1" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="243.8" y1="345.5" x2="247.2" y2="347.5" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="235.5" y1="351.5" x2="240.4" y2="356.4" stroke="#111318" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="229.5" y1="359.8" x2="231.5" y2="363.2" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="220.1" y1="363.7" x2="221.1" y2="367.5" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="210.0" y1="362.0" x2="210.0" y2="369.0" stroke="#111318" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="199.9" y1="363.7" x2="198.9" y2="367.5" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="190.5" y1="359.8" x2="188.5" y2="363.2" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="184.5" y1="351.5" x2="179.6" y2="356.4" stroke="#111318" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="176.2" y1="345.5" x2="172.8" y2="347.5" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="172.3" y1="336.1" x2="168.5" y2="337.1" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="174.0" y1="326.0" x2="167.0" y2="326.0" stroke="#111318" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="172.3" y1="315.9" x2="168.5" y2="314.9" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="176.2" y1="306.5" x2="172.8" y2="304.5" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="184.5" y1="300.5" x2="179.6" y2="295.6" stroke="#111318" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="190.5" y1="292.2" x2="188.5" y2="288.8" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="199.9" y1="288.3" x2="198.9" y2="284.5" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="210.0" y1="290.0" x2="210.0" y2="283.0" stroke="#111318" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="220.1" y1="288.3" x2="221.1" y2="284.5" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="229.5" y1="292.2" x2="231.5" y2="288.8" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="235.5" y1="300.5" x2="240.4" y2="295.6" stroke="#111318" stroke-opacity="0.55" stroke-width="1"/>
+      <line x1="243.8" y1="306.5" x2="247.2" y2="304.5" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <line x1="247.7" y1="315.9" x2="251.5" y2="314.9" stroke="#111318" stroke-opacity="0.24" stroke-width="1"/>
+      <animateTransform attributeName="transform" type="rotate" from="360 210 326" to="0 210 326" dur="78s" repeatCount="indefinite"/>
+    </g>
+
+    <polygon points="210,298 238,326 210,354 182,326" fill="none" stroke="#111318" stroke-opacity="0.32" stroke-width="1.2"/>
+    <line x1="182" y1="326" x2="238" y2="326" stroke="#C8D0DF" stroke-width="1"/>
+    <line x1="210" y1="298" x2="210" y2="354" stroke="#C8D0DF" stroke-width="1"/>
+
+    <polygon points="210,293.2 214.8,298 210,302.8 205.2,298" fill="#FFFFFF" stroke="#111318" stroke-width="1.4"/>
+    <polygon points="238,321.2 242.8,326 238,330.8 233.2,326" fill="#7A583B" stroke="#7A583B" stroke-width="1.2"/>
+    <polygon points="210,349.2 214.8,354 210,358.8 205.2,354" fill="#FFFFFF" stroke="#111318" stroke-width="1.4"/>
+    <polygon points="182,321.2 186.8,326 182,330.8 177.2,326" fill="#FFFFFF" stroke="#111318" stroke-width="1.4"/>
+
+    <rect x="202" y="318" width="16" height="16" fill="#FFFFFF" stroke="#111318" stroke-width="1.3"/>
+    <line x1="206.5" y1="326" x2="213.5" y2="326" stroke="#7A583B" stroke-width="1.4"/>
+    <line x1="210" y1="322.5" x2="210" y2="329.5" stroke="#7A583B" stroke-width="1.4"/>
+
+    <!-- Stationary Reticle Pill -->
+    <rect x="86" y="394" width="248" height="22" fill="#FFFFFF" stroke="#C8D0DF" stroke-width="1"/>
+    <rect x="90" y="398" width="14" height="14" fill="#F6F8FC" stroke="#111318" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="97" y="408" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#111318">⇄</text>
+    <text x="112" y="408.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.0" fill="#4E5462">LOOP · PLAN / ACT / VERIFY</text>
+  </g>
+</svg>

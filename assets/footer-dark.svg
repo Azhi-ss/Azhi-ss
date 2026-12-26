@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 42" width="880" height="42" role="img" aria-label="Zorya · DP Technology · Beijing · AI4S Agents">
+  <rect x="0.5" y="0.5" width="879" height="41" fill="#181E2A" stroke="#283142" stroke-width="1"/>
+  <path d="M6 11V6H11 M869 6H874V11 M6 31V36H11 M869 36H874V31" fill="none" stroke="#3B465C" stroke-width="1"/>
+
+  <polygon points="22,17.8 25.2,21 22,24.2 18.8,21" fill="#DAB289" stroke="none" stroke-width="1.2"/>
+  <text x="33" y="24.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#8B96AA">ZORYA // DP TECHNOLOGY · BEIJING</text>
+
+  <!-- Center Mini Optical Vernier -->
+  <line x1="392" y1="21" x2="488" y2="21" stroke="#3B465C" stroke-width="1"/>
+  <line x1="422" y1="21" x2="458" y2="21" stroke="#F2F5FA" stroke-width="2"/>
+  <polygon points="440,17.8 443.2,21 440,24.2 436.8,21" fill="#DAB289" stroke="none" stroke-width="1.2"/>
+
+  <text x="858" y="24.5" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.3" fill="#8B96AA">AI4S · AGENTS · OPEN SOURCE</text>
+</svg>
