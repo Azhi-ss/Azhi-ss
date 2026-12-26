@@ -6,8 +6,8 @@
   </picture>
 </p>
 
-Forward Deployed Engineer at **DP Technology** (Beijing), building agents and developer workflows for AI for Science.
-Focused on reusable agent skills, multi-agent harnesses, and objective verification loops that ship in real environments.
+Working across **AI4S** and production agent systems — from multi-CLI gateways and Feishu workflows to reusable skill packs and peer-mesh swarms.
+Built for real field delivery: isolated execution, explicit guardrails, and objective verifiers.
 
 ### Focus
 
@@ -22,18 +22,18 @@ Focused on reusable agent skills, multi-agent harnesses, and objective verificat
 ### Selected Work
 
 <p align="center">
-  <a href="https://github.com/Azhi-ss/academic-figure-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-academic-figure-skills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-academic-figure-skills-light.svg" /><img alt="academic-figure-skills" src="assets/proj-academic-figure-skills-light.svg" width="49%" /></picture></a>
-  <a href="https://github.com/Azhi-ss/cursorcli2api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-cursorcli2api-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-cursorcli2api-light.svg" /><img alt="cursorcli2api" src="assets/proj-cursorcli2api-light.svg" width="49%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/academic-figure-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-academic-figure-skills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-academic-figure-skills-light.svg" /><img alt="academic-figure-skills" src="assets/proj-academic-figure-skills-light.svg" width="49.4%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/cursorcli2api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-cursorcli2api-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-cursorcli2api-light.svg" /><img alt="cursorcli2api" src="assets/proj-cursorcli2api-light.svg" width="49.4%" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Azhi-ss/html-effectiveness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-html-effectiveness-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-html-effectiveness-light.svg" /><img alt="html-effectiveness" src="assets/proj-html-effectiveness-light.svg" width="49%" /></picture></a>
-  <a href="https://github.com/Azhi-ss/feishu-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-feishu-agent-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-feishu-agent-light.svg" /><img alt="feishu-agent" src="assets/proj-feishu-agent-light.svg" width="49%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/html-effectiveness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-html-effectiveness-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-html-effectiveness-light.svg" /><img alt="html-effectiveness" src="assets/proj-html-effectiveness-light.svg" width="49.4%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/feishu-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-feishu-agent-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-feishu-agent-light.svg" /><img alt="feishu-agent" src="assets/proj-feishu-agent-light.svg" width="49.4%" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Azhi-ss/Pi-Swarm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-pi-swarm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-pi-swarm-light.svg" /><img alt="Pi-Swarm" src="assets/proj-pi-swarm-light.svg" width="49%" /></picture></a>
-  <a href="https://github.com/Azhi-ss/algorithm-evolve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-algorithm-evolve-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-algorithm-evolve-light.svg" /><img alt="algorithm-evolve" src="assets/proj-algorithm-evolve-light.svg" width="49%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/Pi-Swarm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-pi-swarm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-pi-swarm-light.svg" /><img alt="Pi-Swarm" src="assets/proj-pi-swarm-light.svg" width="49.4%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/algorithm-evolve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-algorithm-evolve-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-algorithm-evolve-light.svg" /><img alt="algorithm-evolve" src="assets/proj-algorithm-evolve-light.svg" width="49.4%" /></picture></a>
 </p>
 
 ### Toolchain

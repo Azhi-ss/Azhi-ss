@@ -65,7 +65,7 @@
   <!-- Care-Label Role Line -->
   <rect x="34" y="120" width="2.5" height="17" fill="#DAB289"/>
   <text x="45" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F2F5FA">Forward Deployed Engineer</text>
-  <text x="234" y="133" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#DAB289">@ DP Technology</text>
+  <text x="244" y="133" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#DAB289">@ DP Technology</text>
 
   <!-- Concise Positioning Copy -->
   <text x="34" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#B2BCCB">Building production agents, reusable skills, and verifier-gated</text>
