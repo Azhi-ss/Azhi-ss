@@ -7,7 +7,7 @@
   <!-- Top Telemetry Bar -->
   <rect x="3" y="1" width="428" height="31" fill="#F6F8FC"/>
   <line x1="3" y1="32" x2="431" y2="32" stroke="#E1E5EE" stroke-width="1"/>
-  <text x="16" y="20" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#5C6474">03 // AGENT SKILL · ARTIFACTS</text>
+  <text x="16" y="20" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="1.2" fill="#5C6474">04 // AGENT SKILL · ARTIFACTS</text>
 
   <!-- Right Metric / Spec Badge -->
   <rect x="284" y="7.5" width="134" height="17" fill="#F3F6FB" stroke="#D8E0EC" stroke-width="1"/>

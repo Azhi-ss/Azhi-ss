@@ -39,21 +39,22 @@
 
 **现状问题**：当前只置顶了 5 个仓库（`academic-figure-skills`、`cursorcli2api`、`algorithm-evolve`、`feishu-agent`、`Pi-Swarm`），空着第 6 个槽位；同时把 0★ 且缺失 description 的 `algorithm-evolve` 排在了第 3 位，漏掉了 7★ 的 `html-effectiveness`。
 
-**建议新顺序（与新版 README 6 张精选卡 1:1 呼应）：**
+**建议新顺序（前 4 位与新版 README 的 2×2 Selected Work 完全一致，后 2 位补足多智能体底座与工程广度）：**
 
 1. **`academic-figure-skills`**（269★ · 16 forks · Python）
    - 绝对旗舰门面，精准踩中「AI4S × Agent Skills」两条主线。
 2. **`cursorcli2api`**（89★ · 17 forks · TypeScript）
    - 第二高星项目，直接证明 Agent 网关 / 运行时基础设施的工程交付力。
-3. **`html-effectiveness`**（7★ · HTML）
-   - 第三高星，体现 FDE 面向可读交付物与 Agent Skill 设计的判断力，补齐当前漏置顶的空缺。
-4. **`feishu-agent`**（1★ · TypeScript）
-   - 贴合 FDE 现场交付：飞书自动化、长记忆与高风险审批门禁，企业工作流代表作。
-5. **`Pi-Swarm`**（0★ · TypeScript）
-   - 435 个单测通过、带完整架构文档，代表「去中心化多智能体 + 客观机器裁判」的工程品味。
-6. **`algorithm-evolve`**（0★ · Python）
-   - Codex 插件形态的受限算法搜索（MCGS + 独立评估器），且与前面形成 Python / TypeScript / HTML 语言均衡（**执行置顶前请先补齐它的 repo description**）。
-   - *备选第 6 位*：若更想突出「个人前端视觉规范」或「最新自主科研底座」，也可在补齐 description 后替换为 `frontend-taste`（2026-12-25 刚更新，含 5 套审美主题与 agent skill）或 `evoK`（2026-11-16 更新，1 fork，Pi SDK 自主研究 harness）。
+3. **`feishu-agent`**（1★ · TypeScript）
+   - 紧贴 FDE 现场交付主线：飞书自动化、长记忆与高风险审批门禁，企业工作流代表作。
+4. **`html-effectiveness`**（7★ · HTML）
+   - 第三高星，体现 FDE 面向可读交互交付物与 Agent Skill 设计的判断力，补齐当前漏置顶的空缺。
+5. **`Pi-Swarm`**（0★ · TypeScript）— *第 5 位推荐*
+   - 435 个单测通过、附完整架构规范，从 README 主舞台退到置顶栏做深度背书，展示「去中心化多智能体 + 客观机器裁判」的底层系统能力。
+6. **`evoK`**（0★ · 1 fork · TypeScript）或 **`algorithm-evolve`**（0★ · Python）— *第 6 位二选一推荐*
+   - 选 **`algorithm-evolve`**（推荐偏稳）：Codex 插件形态的受限算法搜索（MCGS + 独立评估器），双语文档齐全、开箱即装，且与前面形成 Python / TypeScript / HTML 语言均衡（置顶前需先补齐 repo description）。
+   - 选 **`evoK`**（推荐偏科研 Agent 纵深）：近期活跃（2026-11-16）且已有 1 fork，基于 Pi SDK 的自主研究 harness（任务 DAG、隔离实验、证据门控晋级），同样需先补齐 repo description。
+   - *轻量化备选*：也可放 **`codex2ppt`**（2★ · Python，有真实星标，与 `academic-figure-skills` 构成科研产出技能组合）或 **`Azhi_skills`**（1★，日常工程流技能集合，需先补 description）。
 
 > **不建议置顶**：`mamba2poly`、`polyevo`、`gaff2kme`、`autoscf`、`JCTC-` 均属高分子 / 计算化学旧方向，应从主页与置顶位退出。
 

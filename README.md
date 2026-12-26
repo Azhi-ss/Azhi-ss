@@ -27,13 +27,8 @@ Built for real field delivery: isolated execution, explicit guardrails, and obje
 </p>
 
 <p align="center">
-  <a href="https://github.com/Azhi-ss/html-effectiveness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-html-effectiveness-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-html-effectiveness-light.svg" /><img alt="html-effectiveness" src="assets/proj-html-effectiveness-light.svg" width="49.4%" /></picture></a>
   <a href="https://github.com/Azhi-ss/feishu-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-feishu-agent-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-feishu-agent-light.svg" /><img alt="feishu-agent" src="assets/proj-feishu-agent-light.svg" width="49.4%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Azhi-ss/Pi-Swarm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-pi-swarm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-pi-swarm-light.svg" /><img alt="Pi-Swarm" src="assets/proj-pi-swarm-light.svg" width="49.4%" /></picture></a>
-  <a href="https://github.com/Azhi-ss/algorithm-evolve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-algorithm-evolve-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-algorithm-evolve-light.svg" /><img alt="algorithm-evolve" src="assets/proj-algorithm-evolve-light.svg" width="49.4%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/html-effectiveness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-html-effectiveness-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-html-effectiveness-light.svg" /><img alt="html-effectiveness" src="assets/proj-html-effectiveness-light.svg" width="49.4%" /></picture></a>
 </p>
 
 ### Toolchain
@@ -50,6 +45,6 @@ Built for real field delivery: isolated execution, explicit guardrails, and obje
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-    <img alt="Zorya · DP Technology · Atelier Blanc Kinetic" src="assets/footer-light.svg" width="100%" />
+    <img alt="Zorya · DP Technology · Beijing · AI4S Agents" src="assets/footer-light.svg" width="100%" />
   </picture>
 </p>
