@@ -1,28 +1,55 @@
-#### Hello
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img alt="Zorya — Forward Deployed Engineer at DP Technology building AI4S Agents" src="assets/hero-light.svg" width="100%" />
+  </picture>
+</p>
 
-- I'm Zorya, at DP Technology. I work on polymer informatics, and on the agents around that work.
-- I build coding agents and skills: multi-agent swarms, Feishu workflows, paper-figure skills, and bounded algorithm search.
-- A force field represents the molecule. An agent is finished only when a checker passes.
-- Beijing
+Forward Deployed Engineer at **DP Technology** (Beijing), building agents and developer workflows for AI for Science.
+Focused on reusable agent skills, multi-agent harnesses, and objective verification loops that ship in real environments.
 
-#### Languages & Tools
+### Focus
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,linux,docker,ts,nodejs,git,bash&theme=dark" />
-  <img alt="python, pytorch, linux, docker, typescript, nodejs, git, bash" src="https://skillicons.dev/icons?i=python,pytorch,linux,docker,ts,nodejs,git,bash&theme=light" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/focus-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/focus-light.svg" />
+    <img alt="Core Focus: Agent Systems, Agent Skills, Forward Deployed Engineering, AI for Science" src="assets/focus-light.svg" width="100%" />
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Azhi-ss&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000" />
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Azhi-ss&show_icons=true&theme=default&hide_border=true&bg_color=00000000" />
-</picture>
+### Selected Work
 
-#### Highlights
+<p align="center">
+  <a href="https://github.com/Azhi-ss/academic-figure-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-academic-figure-skills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-academic-figure-skills-light.svg" /><img alt="academic-figure-skills" src="assets/proj-academic-figure-skills-light.svg" width="49%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/cursorcli2api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-cursorcli2api-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-cursorcli2api-light.svg" /><img alt="cursorcli2api" src="assets/proj-cursorcli2api-light.svg" width="49%" /></picture></a>
+</p>
 
-| Projects | Stars | Forks |
-| :--- | :--- | :--- |
-| [academic-figure-skills](https://github.com/Azhi-ss/academic-figure-skills): Paper figures, from a plan and a palette through rendering to a visual audit. | ![Stars](https://img.shields.io/github/stars/Azhi-ss/academic-figure-skills?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Azhi-ss/academic-figure-skills?style=flat-square&labelColor=343b41) |
-| [cursorcli2api](https://github.com/Azhi-ss/cursorcli2api): Cursor Agent CLI behind an OpenAI- and Anthropic-compatible API. | ![Stars](https://img.shields.io/github/stars/Azhi-ss/cursorcli2api?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Azhi-ss/cursorcli2api?style=flat-square&labelColor=343b41) |
-| [Pi-Swarm](https://github.com/Azhi-ss/Pi-Swarm): A flat multi-agent swarm for Pi. No central dispatcher. Done means the verifier passed. | ![Stars](https://img.shields.io/github/stars/Azhi-ss/Pi-Swarm?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Azhi-ss/Pi-Swarm?style=flat-square&labelColor=343b41) |
-| [feishu-agent](https://github.com/Azhi-ss/feishu-agent): Feishu messages, docs, and approvals through Pi and lark-cli, with memory and confirmation. | ![Stars](https://img.shields.io/github/stars/Azhi-ss/feishu-agent?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Azhi-ss/feishu-agent?style=flat-square&labelColor=343b41) |
-| [algorithm-evolve](https://github.com/Azhi-ss/algorithm-evolve): Bounded algorithm search. Isolated candidates, scores from an evaluator. | ![Stars](https://img.shields.io/github/stars/Azhi-ss/algorithm-evolve?style=flat-square&labelColor=343b41) | ![Forks](https://img.shields.io/github/forks/Azhi-ss/algorithm-evolve?style=flat-square&labelColor=343b41) |
+<p align="center">
+  <a href="https://github.com/Azhi-ss/html-effectiveness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-html-effectiveness-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-html-effectiveness-light.svg" /><img alt="html-effectiveness" src="assets/proj-html-effectiveness-light.svg" width="49%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/feishu-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-feishu-agent-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-feishu-agent-light.svg" /><img alt="feishu-agent" src="assets/proj-feishu-agent-light.svg" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Azhi-ss/Pi-Swarm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-pi-swarm-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-pi-swarm-light.svg" /><img alt="Pi-Swarm" src="assets/proj-pi-swarm-light.svg" width="49%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/algorithm-evolve"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-algorithm-evolve-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-algorithm-evolve-light.svg" /><img alt="algorithm-evolve" src="assets/proj-algorithm-evolve-light.svg" width="49%" /></picture></a>
+</p>
+
+### Toolchain
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+    <img alt="Toolchain: Python, TypeScript, Rust, Node/Bun, Docker, Linux, Git, Shell" src="assets/stack-light.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+    <img alt="Zorya · DP Technology · Atelier Blanc Kinetic" src="assets/footer-light.svg" width="100%" />
+  </picture>
+</p>
