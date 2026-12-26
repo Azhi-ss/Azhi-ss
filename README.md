@@ -22,13 +22,10 @@ Built for real field delivery: isolated execution, explicit guardrails, and obje
 ### Selected Work
 
 <p align="center">
-  <a href="https://github.com/Azhi-ss/academic-figure-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-academic-figure-skills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-academic-figure-skills-light.svg" /><img alt="academic-figure-skills" src="assets/proj-academic-figure-skills-light.svg" width="49.4%" /></picture></a>
-  <a href="https://github.com/Azhi-ss/cursorcli2api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-cursorcli2api-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-cursorcli2api-light.svg" /><img alt="cursorcli2api" src="assets/proj-cursorcli2api-light.svg" width="49.4%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Azhi-ss/feishu-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-feishu-agent-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-feishu-agent-light.svg" /><img alt="feishu-agent" src="assets/proj-feishu-agent-light.svg" width="49.4%" /></picture></a>
-  <a href="https://github.com/Azhi-ss/html-effectiveness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-html-effectiveness-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-html-effectiveness-light.svg" /><img alt="html-effectiveness" src="assets/proj-html-effectiveness-light.svg" width="49.4%" /></picture></a>
+  <a href="https://github.com/Azhi-ss/academic-figure-skills"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-academic-figure-skills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-academic-figure-skills-light.svg" /><img alt="academic-figure-skills" src="assets/proj-academic-figure-skills-light.svg" width="418" /></picture></a>
+  <a href="https://github.com/Azhi-ss/cursorcli2api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-cursorcli2api-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-cursorcli2api-light.svg" /><img alt="cursorcli2api" src="assets/proj-cursorcli2api-light.svg" width="418" /></picture></a>
+  <a href="https://github.com/Azhi-ss/feishu-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-feishu-agent-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-feishu-agent-light.svg" /><img alt="feishu-agent" src="assets/proj-feishu-agent-light.svg" width="418" /></picture></a>
+  <a href="https://github.com/Azhi-ss/html-effectiveness"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/proj-html-effectiveness-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/proj-html-effectiveness-light.svg" /><img alt="html-effectiveness" src="assets/proj-html-effectiveness-light.svg" width="418" /></picture></a>
 </p>
 
 ### Toolchain
